@@ -1,0 +1,804 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#180c2c">
+<title>For Shobika Sri ❤️ | Happy New Year 2027</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --pink: #ff80bd;
+  --purple: #b18aff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background:
+    radial-gradient(ellipse at 15% 20%,#51215d 0%,transparent 40%),
+    radial-gradient(ellipse at 85% 80%,#42215e 0%,transparent 40%),
+    linear-gradient(135deg,#10091f,#241035,#170c2c);
+  color: white;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.ml {
+  font-family: 'Poppins', sans-serif;
+  line-height: 2;
+}
+
+#particles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.particle {
+  position: absolute;
+  bottom: -40px;
+  animation: floatUp linear forwards;
+  opacity: .8;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 17px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+  background: #160b27aa;
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid #ffffff12;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ff9dce;
+}
+
+.music-btn {
+  background: #ffffff15;
+  color: white;
+  border: 1px solid #ffffff30;
+  padding: 10px 16px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+section {
+  min-height: 100vh;
+  padding: 110px 20px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.hidden { display: none !important; }
+
+.hero-heart {
+  font-size: 75px;
+  animation: heartbeat 1.5s infinite;
+  filter: drop-shadow(0 0 20px #ff75bc);
+}
+
+@keyframes heartbeat {
+  50% { transform: scale(1.18); }
+}
+
+h1 {
+  font-size: clamp(35px,7vw,70px);
+  line-height: 1.3;
+  background: linear-gradient(90deg,#ff9fce,#fff,#c3a3ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  margin: 15px 0;
+}
+
+h2 {
+  color: #ffaad6;
+  font-size: clamp(23px,4vw,35px);
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: #e5cce9;
+  max-width: 650px;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+.btn {
+  margin-top: 28px;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 40px;
+  background: linear-gradient(100deg,#ff66ad,#a66aff);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 25px #e76ab855;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 0 35px #ff80bd99;
+}
+
+.glass {
+  width: min(700px,95%);
+  background: #ffffff17;
+  backdrop-filter: blur(18px);
+  border: 1px solid #ffffff25;
+  border-radius: 25px;
+  padding: clamp(22px,5vw,42px);
+  box-shadow: 0 15px 50px #0003;
+}
+
+.glass p {
+  color: #f5e5f3;
+  font-size: 17px;
+  text-align: center;
+}
+
+.typing {
+  min-height: 300px;
+  white-space: pre-line;
+}
+
+.divider {
+  height: 2px;
+  width: 100px;
+  background: linear-gradient(90deg,#ff80bd,#a98aff);
+  margin: 20px auto;
+  border-radius: 20px;
+}
+
+.reason-grid {
+  width: min(850px,95%);
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.reason {
+  background: #ffffff10;
+  border: 1px solid #ffffff1d;
+  padding: 25px 18px;
+  border-radius: 20px;
+  transition: .3s;
+}
+
+.reason:hover {
+  transform: translateY(-7px);
+  background: #ff80bd20;
+}
+
+.reason span { font-size: 35px; }
+
+.reason p {
+  font-family: 'Poppins',sans-serif;
+  margin-top: 10px;
+  color: #f6e2f1;
+  line-height: 1.8;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.time-box {
+  min-width: 75px;
+  padding: 15px;
+  background: #ffffff12;
+  border: 1px solid #ffffff25;
+  border-radius: 15px;
+}
+
+.time-box strong {
+  display: block;
+  font-size: 25px;
+  color: #ff9dce;
+}
+
+.time-box small { color: #e8d2e9; }
+
+.final-sign {
+  color: #ff9dce;
+  font-size: 28px;
+  margin-top: 25px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #c9a9d0;
+  border-top: 1px solid #ffffff15;
+}
+
+#fireworks {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 20;
+}
+
+@media(max-width:600px) {
+  nav { padding:14px 5%; }
+  .logo { font-size:16px; }
+  section { padding-left:15px; padding-right:15px; }
+  .glass p { font-size:16px; }
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+<canvas id="fireworks"></canvas>
+
+<nav>
+  <div class="logo">💗 Shobika Sri's Surprise</div>
+  <button class="music-btn" id="musicBtn">♫ Music: OFF</button>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+
+  <div class="hero-heart">💗</div>
+
+  <p style="color:#ffb6dc;letter-spacing:4px">
+    A SPECIAL MESSAGE FOR YOU
+  </p>
+
+  <h1>Hey Shobika Sri! 🌸</h1>
+
+  <p class="subtitle">
+    Unakkaga romba special-ah oru surprise
+    ready pannirukken. ❤️
+    <br>
+    Indha year mudiyurathukku munnadi
+    unakku oru important-aana vishayam sollanum.
+  </p>
+
+  <button class="btn" onclick="openLetter()">
+    Open Your Surprise 💌
+  </button>
+
+  <p style="margin-top:25px;color:#c8a7d3">
+    Made with love by Subash ❤️
+  </p>
+
+</section>
+
+<!-- LETTER -->
+<section id="letter" class="hidden">
+
+  <h2>💌 Oru Letter Unakkaga...</h2>
+  <div class="divider"></div>
+
+  <div class="glass">
+    <p class="ml typing" id="letterText"></p>
+  </div>
+
+  <button class="btn" onclick="showPage('friendship')">
+    Continue ❤️
+  </button>
+
+</section>
+
+<!-- FRIENDSHIP -->
+<section id="friendship" class="hidden">
+
+  <div class="hero-heart">🦋</div>
+  <h1>Namma Friendship</h1>
+
+  <div class="glass">
+    <p class="ml">
+      Shobika, life-la neraya people namma life-kulla
+      varuvaanga, povanga. Aana sila friendships mattum
+      dhaan namma heart-la eppovume special-ah irukkum.
+      <br><br>
+
+      Nee en life-la irukkurathunaala neraya
+      small moments kooda happy memories-ah maarudhu.
+      <br><br>
+
+      Un happiness-la naanum happy aaganum,
+      un dreams-ku support-ah irukkanum,
+      unakku oru nalla friend-ah irukkanum
+      nu dhaan eppovume aasai.
+      <br><br>
+
+      Naan perfect friend-ah irukkanumnu
+      solla mudiyadhu. Aana un kitta eppovume
+      genuine-ah irukkanum nu aasai.
+      <br><br>
+
+      Unna maadhiri oru bestie kidaichathu
+      enakku romba special.
+    </p>
+  </div>
+
+  <button class="btn" onclick="showPage('reasons')">
+    Why You're Special? 🌷
+  </button>
+
+</section>
+
+<!-- REASONS -->
+<section id="reasons" class="hidden">
+
+  <h1>Shobika, You're Special! ❤️</h1>
+
+  <p class="subtitle">
+    Unna oru special friend-ah aakkura sila reasons...
+  </p>
+
+  <div class="reason-grid">
+
+    <div class="reason">
+      <span>🌸</span>
+      <p>Un presence-e normal days-ah kooda beautiful-ah maathidum.</p>
+    </div>
+
+    <div class="reason">
+      <span>💗</span>
+      <p>Un smile paakkumbodhu enakkum romba happy-ah irukkum.</p>
+    </div>
+
+    <div class="reason">
+      <span>🦋</span>
+      <p>Unna maadhiri oru bestie kidaichathu enakku lucky.</p>
+    </div>
+
+    <div class="reason">
+      <span>✨</span>
+      <p>Un dreams ellame successful-ah achieve pannanum nu aasai.</p>
+    </div>
+
+    <div class="reason">
+      <span>❤️</span>
+      <p>Namma friendship enakku eppovume romba valuable.</p>
+    </div>
+
+    <div class="reason">
+      <span>🌷</span>
+      <p>Nee eppovume happy-ah and peaceful-ah irukkanum.</p>
+    </div>
+
+  </div>
+
+  <button class="btn" onclick="showPage('newyear')">
+    One Last Surprise 🎁
+  </button>
+
+</section>
+
+<!-- NEW YEAR -->
+<section id="newyear" class="hidden">
+
+  <div class="hero-heart">🎆</div>
+
+  <h1>Happy New Year 2027!</h1>
+
+  <h2>En Dear Bestie Shobika Sri-ku ❤️</h2>
+
+  <p class="subtitle">
+    Oru pudhu varusham, neraya pudhu hopes,
+    beautiful dreams and happy memories...
+  </p>
+
+  <div class="countdown" id="countdown">
+    <div class="time-box">
+      <strong id="days">00</strong><small>Days</small>
+    </div>
+    <div class="time-box">
+      <strong id="hours">00</strong><small>Hours</small>
+    </div>
+    <div class="time-box">
+      <strong id="minutes">00</strong><small>Minutes</small>
+    </div>
+    <div class="time-box">
+      <strong id="seconds">00</strong><small>Seconds</small>
+    </div>
+  </div>
+
+  <div class="glass">
+    <p class="ml">
+      Indha pudhu varusham un life-la neraya
+      happiness, success and peace kondu varanum.
+      <br><br>
+
+      Nee aasai padura ella vishayangalum
+      un life-la nadakkanum.
+      Nee ninaikkura heights ellathayum reach pannanum.
+      Un face-la irukkura smile eppovume
+      maraiyaama irukkanum.
+      <br><br>
+
+      Life-la evlo changes vandhaalum,
+      unna oru nalla friend-ah kidaichathula
+      enakku eppovume happiness dhaan.
+      <br><br>
+
+      En life-la oru special bestie-ah irukkurathukku
+      romba thanks Shobika!
+      🥹❤️
+    </p>
+
+    <div class="final-sign">
+      With love,<br>
+      Subash ❤️
+    </div>
+  </div>
+
+  <button class="btn" onclick="finalSurprise()">
+    Click For Final Surprise 🎆
+  </button>
+
+  <div id="finalMessage" class="hidden" style="margin-top:35px">
+    <div class="hero-heart">💖</div>
+    <h1>You're Irreplaceable!</h1>
+
+    <p class="subtitle">
+      Unna maadhiri oru friend-ah marubadiyum
+      kandupidikkurathu romba kashtam.
+      <br><br>
+      En life-la irukkura beautiful friendships-la
+      nee oru special person Shobika.
+      <br><br>
+      Eppovume ippadiye happy-ah iru.
+      <br>
+      Romba paasathoda...
+    </p>
+
+    <h2 style="margin-top:25px">
+      Forever Besties! 🦋
+    </h2>
+
+    <p style="color:#ffacd6">
+      — Subash ❤️
+    </p>
+  </div>
+
+</section>
+
+<footer>
+  Made with ❤️ by Subash | For Shobika Sri
+  <br>
+  A friendship worth celebrating 🌸
+</footer>
+
+<script>
+
+// PAGE NAVIGATION
+function showPage(id) {
+  document.querySelectorAll('section').forEach(s => {
+    s.classList.add('hidden');
+  });
+
+  document.getElementById(id).classList.remove('hidden');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// TANGLISH LETTER TYPING
+const letter =
+`My Dear Shobika Sri ❤️
+
+Life-la neraya people-ah namma meet pannuvom.
+Aana sila people mattum dhaan namma heart-la
+oru special place-ah occupy pannuvaanga.
+
+Andha maadhiri en life-la romba valuable-aana
+oru person dhaan nee.
+
+Un kooda pesura ovvoru moment-um,
+namma serndhu sirikkura ovvoru time-um
+enakku romba happy-ah irukkum.
+
+Sometimes naan idhellam open-ah sollaama
+irukkalaam. Aana un friendship enakku
+evlo important nu unakku theriyanum.
+
+En life-la nee oru nalla friend-ah
+irukkurathukku romba thanks.
+
+Nee eppovume happy-ah irukkanum.
+Un dreams ellame nijamaaganum.
+Un life-la sadness-ah vida happiness
+adhigama irukkanum.
+
+Namma friendship eppovume ippadiye
+beautiful-ah continue aaganum.
+
+Romba paasathoda,
+Un friend,
+Subash ❤️`;
+
+let typingTimer;
+
+function openLetter() {
+  showPage('letter');
+
+  const output = document.getElementById('letterText');
+  output.textContent = '';
+  let i = 0;
+
+  clearInterval(typingTimer);
+
+  typingTimer = setInterval(() => {
+    output.textContent = letter.substring(0,i+1);
+    i++;
+
+    if(i >= letter.length) {
+      clearInterval(typingTimer);
+    }
+  },45);
+}
+
+// FLOATING PARTICLES
+const particleContainer = document.getElementById('particles');
+
+function createParticle() {
+  const p = document.createElement('span');
+  p.className = 'particle';
+
+  const symbols = ['💗','✨','🌸','💕','🦋'];
+  p.textContent = symbols[Math.floor(Math.random()*symbols.length)];
+
+  p.style.left = Math.random()*100 + 'vw';
+  p.style.fontSize = (12+Math.random()*22)+'px';
+  p.style.animationDuration = (5+Math.random()*5)+'s';
+
+  particleContainer.appendChild(p);
+
+  setTimeout(() => p.remove(),10000);
+}
+
+setInterval(createParticle,450);
+
+// COUNTDOWN
+function updateCountdown() {
+  const target = new Date('2027-01-01T00:00:00+05:30');
+  const diff = target-new Date();
+
+  if(diff <= 0) {
+    document.getElementById('countdown').innerHTML =
+      '<h2>🎉 Happy New Year 2027! 🎉</h2>';
+    return;
+  }
+
+  document.getElementById('days').textContent =
+    Math.floor(diff/86400000);
+
+  document.getElementById('hours').textContent =
+    Math.floor(diff/3600000)%24;
+
+  document.getElementById('minutes').textContent =
+    Math.floor(diff/60000)%60;
+
+  document.getElementById('seconds').textContent =
+    Math.floor(diff/1000)%60;
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+// AUTOMATIC BACKGROUND MUSIC
+let audioContext = null;
+let musicPlaying = false;
+let musicTimer = null;
+let noteIndex = 0;
+
+const notes = [
+  261.63,329.63,392,329.63,
+  293.66,349.23,440,349.23
+];
+
+function playNote() {
+  if(!audioContext || !musicPlaying) return;
+
+  const oscillator = audioContext.createOscillator();
+  const gain = audioContext.createGain();
+
+  oscillator.type = 'sine';
+  oscillator.frequency.value =
+    notes[noteIndex % notes.length];
+
+  gain.gain.setValueAtTime(
+    0.0001,audioContext.currentTime
+  );
+
+  gain.gain.exponentialRampToValueAtTime(
+    0.04,audioContext.currentTime+0.1
+  );
+
+  gain.gain.exponentialRampToValueAtTime(
+    0.0001,audioContext.currentTime+1.1
+  );
+
+  oscillator.connect(gain);
+  gain.connect(audioContext.destination);
+
+  oscillator.start();
+  oscillator.stop(audioContext.currentTime+1.2);
+
+  noteIndex++;
+}
+
+async function startMusic() {
+  if(musicPlaying) return;
+
+  const Audio = window.AudioContext ||
+                window.webkitAudioContext;
+
+  if(!Audio) return;
+
+  try {
+    if(!audioContext) {
+      audioContext = new Audio();
+    }
+
+    if(audioContext.state === 'suspended') {
+      await audioContext.resume();
+    }
+
+    musicPlaying = true;
+
+    document.getElementById('musicBtn').textContent =
+      '♫ Music: ON';
+
+    playNote();
+
+    musicTimer = setInterval(playNote,650);
+
+  } catch(error) {
+    console.log('Music could not start:',error);
+  }
+}
+
+// First click anywhere starts music automatically
+document.addEventListener('click',startMusic,{once:true});
+
+// Music button pause/resume
+document.getElementById('musicBtn').addEventListener(
+  'click',
+  async function(event) {
+    event.stopPropagation();
+
+    if(!musicPlaying) {
+      await startMusic();
+    } else {
+      musicPlaying = false;
+      clearInterval(musicTimer);
+      this.textContent = '♫ Music: OFF';
+    }
+  }
+);
+
+// Resume audio when returning to the page
+document.addEventListener('visibilitychange',async () => {
+  if(!document.hidden &&
+     musicPlaying &&
+     audioContext &&
+     audioContext.state === 'suspended') {
+    try {
+      await audioContext.resume();
+    } catch(error) {
+      console.log(error);
+    }
+  }
+});
+
+// FIREWORKS
+const canvas = document.getElementById('fireworks');
+const ctx = canvas.getContext('2d');
+
+function resizeCanvas() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+
+resizeCanvas();
+window.addEventListener('resize',resizeCanvas);
+
+let particles = [];
+
+function burst(x,y) {
+  for(let i=0;i<55;i++) {
+    const angle = Math.random()*Math.PI*2;
+    const speed = 1+Math.random()*5;
+
+    particles.push({
+      x,y,
+      vx:Math.cos(angle)*speed,
+      vy:Math.sin(angle)*speed,
+      life:70,
+      color:`hsl(${Math.random()*360},100%,70%)`
+    });
+  }
+}
+
+function animateFireworks() {
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+
+  particles.forEach(p => {
+    p.x += p.vx;
+    p.y += p.vy;
+    p.vy += .035;
+    p.life--;
+
+    ctx.globalAlpha = Math.max(0,p.life/70);
+    ctx.fillStyle = p.color;
+
+    ctx.beginPath();
+    ctx.arc(p.x,p.y,3,0,Math.PI*2);
+    ctx.fill();
+  });
+
+  particles = particles.filter(p => p.life>0);
+  ctx.globalAlpha = 1;
+
+  requestAnimationFrame(animateFireworks);
+}
+
+animateFireworks();
+
+function finalSurprise() {
+  document.getElementById('finalMessage').classList.remove('hidden');
+
+  for(let i=0;i<9;i++) {
+    setTimeout(() => {
+      burst(
+        Math.random()*canvas.width,
+        Math.random()*canvas.height*.7
+      );
+    },i*250);
+  }
+
+  window.scrollTo({
+    top:document.body.scrollHeight,
+    behavior:'smooth'
+  });
+}
+
+</script>
+
+</body>
+</html>
